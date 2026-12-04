@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 2,
+  "publicationOrigin": "https://petvivo-nzrw4cft.manus.game",
+  "title": "Pet Vivo",
+  "description": "Um pet virtual 2D em português: escolha, nomeie e cuide de um companheiro.",
+  "defaultCaptions": {},
+  "assets": {
+    "favicon": {
+      "digest": "sha256:5743a648b82437e0e60db5e4aa08103cea96b01e110961082223c0e7fa819ebf",
+      "path": "share/5743a648b82437e0e60db5e4aa08103cea96b01e110961082223c0e7fa819ebf.png",
+      "mime": "image/png",
+      "width": 1280,
+      "height": 853,
+      "sizeBytes": 1010767
+    }
+  }
+}
